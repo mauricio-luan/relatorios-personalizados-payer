@@ -1,0 +1,24 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Build de executavel
+build/
+dist/
+*.spec
+
+# Config local
+.vscode/
+
+# Arquivos gerados pela aplicacao
+clientes_tratados.xlsx
+*.csv
+*.xlsx
+
+# Logs temporarios
+*.log
